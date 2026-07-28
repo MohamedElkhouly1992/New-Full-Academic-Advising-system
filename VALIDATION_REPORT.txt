@@ -1,0 +1,30 @@
+NMU Academic Advising System - Validation Report
+Generated: 2026-07-12
+
+DATASET VALIDATION: PASSED
+- Faculties: 14
+- Programs: 53
+- Tracks: 15
+- Curricula: 63
+- Catalog courses: 1,762
+- Every program has at least one curriculum
+- Every curriculum has a continuous semester sequence
+- Every curriculum plan total matches its stored degree total
+- Every mandatory-plan and elective-pool course resolves to the catalog
+
+AUTOMATED TESTS: PASSED (15 tests)
+- Authentication and role accounts
+- University-wide seed counts
+- Program-to-curriculum coverage
+- Curriculum total and semester validation
+- Reference degree totals
+- Course prerequisite enforcement
+- GPA-based credit limits
+- Summer registration rule
+- Registration approval workflow
+- Advisor dashboard and all advisor pages
+- Student dashboard and all student pages
+
+SERVER SMOKE TEST: PASSED
+- Streamlit application started successfully
+- Health endpoint returned: ok
